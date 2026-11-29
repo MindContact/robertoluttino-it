@@ -1,0 +1,43 @@
+# Roberto Luttino
+
+> Roberto Luttino: sviluppatore, maker di interfacce fisiche, appassionato di elettronica, musica e computer a 8 bit. Montalto Dora, vicino a Ivrea. Alias skler0.
+
+Programma da quando c'era il Commodore 64. Con MindContact (https://www.mindcontact.net/), la sua ditta individuale, progetta e sviluppa software su misura, app e sistemi interattivi: dall'analisi del problema al codice, fino all'elettronica.
+
+Per scrivergli si usa il modulo di contatto su mindcontact.net (https://www.mindcontact.net/#contatti). Il sito non pubblica indirizzi email né numeri di telefono.
+
+- [Pagina in italiano](https://robertoluttino.it/)
+- [English version](https://robertoluttino.it/en/)
+
+## Lavoro
+
+- Hagal+Clinic: il suo gestionale per poliambulatori e centri medici, anche multisede, in produzione dal 2016. https://www.mindcontact.net/hagalclinic/
+- Shelf Planner: previsione della domanda per negozi online, insieme a IKIGAI. Sviluppo full-stack.
+- Perfecto: matchmaking per fiere ed eventi B2B, cui contribuisce per IKIGAI. Sviluppo full-stack.
+- PuntoColf: lavoro domestico, contratti, buste paga, contributi. Sviluppo full-stack.
+- Interfacce fisiche: oggetti normali resi interattivi per musei, mostre, teatro ed eventi: OGR Torino, Toronto Biennial of Art 2019, Museo Pavesiano, Museo dell'aeroporto partigiano di Vesime.
+
+Tutti i progetti: https://www.mindcontact.net/#progetti
+
+## Oggetti che rispondono
+
+La sua specialità sono le interfacce fisiche: prende un oggetto normale, come una scrivania, un insieme di meccanismi o un tabellone, e lo rende interattivo. Sensori ed elettronica spariscono dentro l'oggetto, che si accorge di chi lo usa e risponde. Segue tutta la catena tecnica: sensori, elettronica, firmware e software; per gli allestimenti collabora con professionisti del settore. L'idea per esteso: https://skler0.org/posts/interfacce-fisiche/
+
+## Radici
+
+- Ivrea: ha studiato informatica all'ITIS C. Olivetti di Ivrea, la città di Adriano Olivetti.
+- Teatro: al MultiDams di Torino ha studiato con Antonio Pizzo, Vincenzo Lombardo ed Edoardo Fadini (dramma interattivo, teatro multimediale, videoteatro, nuovo teatro).
+- Officine Sintetiche: nel 2008 e nel 2009, dove ha scoperto i sistemi interattivi.
+- Letture: Myron Krueger, Brenda Laurel, Steve Mann, Studio Azzurro, Lev Manovich.
+
+## Passioni
+
+Elettronica, computer (Commodore 64, MS-DOS, Amiga 1200, Windows, Linux e sistemi embedded), musica con un chip SID emulato (hexline) e giochi a 8 bit che girano nel browser su mindcontact.io.
+
+## Altrove
+
+- [mindcontact.net](https://www.mindcontact.net/): software su misura e sistemi interattivi
+- [mindcontact.io](https://mindcontact.io/): giochi, musica e librerie nel browser
+- [mindcontact.app](https://mindcontact.app/): piccole app Android
+- [skler0.org](https://skler0.org/): il suo blog
+- [GitHub](https://github.com/MindContact): il codice che pubblica
